@@ -26,6 +26,7 @@ obj = MyStyle("wfs")
 #
 # # 读：直接 .color，自动触发 @property 方法
 print(obj.color)
+#scsc
 #
 # # 改：直接 = 赋值，自动触发 @color.setter 方法
 # obj.color = "blue"
